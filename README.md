@@ -143,7 +143,5 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ```
 
----
-
 Let me know if you want the file customized with your name, GitHub link, or a real project repo URL.
 ```
